@@ -1,0 +1,368 @@
+body{
+    background-color: #f7f7f7;
+    scroll-behavior: smooth;
+}
+.timer .glass-card{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    width: 55px;
+    height: auto;
+}
+/* nav dropdown hover */
+.dropdown-hover a img{
+    transition: all 0.5s ease;
+}
+.dropdown-hover:hover a img{
+    transform: rotate(180deg);
+}
+.dropdown-hover-menu{
+    position: absolute;
+    top: 50px;
+    visibility: hidden;
+    opacity: 0;
+    z-index: 1000;
+    width: 500px;
+    height: auto;
+}
+.dropdown-hover:hover .dropdown-hover-menu{
+    visibility: visible;
+    opacity: 1;
+}
+.dropdown-hover-menu::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    right: 0;
+    width: 100%;
+    height: 60px;
+}
+.dropdown-hover .dropdown-hover-items:nth-child(1){
+    background-color: $gray-100;
+}
+.dropdown-hover .dropdown-hover-items:hover{
+    background-color: $gray-100;
+}
+/* nav ul li hover */
+.text-hover-green:hover{
+    color: $green !important;
+    transition: all ease 0.3s !important;
+}
+.btn-hover-green:hover{
+    background-color: $green-100;
+    transition: all 0.5s ease;
+}
+/* show content li in "دوره های آموزشی" */
+.hover-content {
+    display: none;
+}
+.hover-content.active {
+    display: block;
+}
+/* offcanvas size */
+.offcanvas{
+    width: 60% !important;
+}
+.content-box {
+    background-color: $gray-100;
+}
+.content-box ul li a:hover{
+    color: $blue-500;
+    transition: all ease 0.3s;
+}
+/* shopping cart drowdown next to the btn"ورود و ثبت نام" */
+.shopping-cart-dropdown {
+    visibility: hidden;
+    opacity: 0;
+    position: absolute;
+    top: 50px;
+    right: -50px;
+    transition: all 0.5s ease;
+}
+.shopping-cart-wrapper:hover .shopping-cart-dropdown {
+    visibility: visible;
+    opacity: 1;
+}
+.shopping-cart-dropdown::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    top: -15px;
+    right: 0;
+}
+/* Animation bell in top banner */
+.bell-icon {
+    display: inline-block;
+    transform-origin: top center;
+    animation: bell-shake 2s ease-in-out infinite;
+}
+@keyframes bell-shake {
+    0%, 100% {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(8deg);
+    }
+    75% {
+        transform: rotate(-8deg);
+    }
+}
+
+/*---------------------- End header style ----------------------*/
+
+span.hero-text{
+    background-color: $green-100;
+    display: inline-block;
+    position: relative;
+    border: 1px solid $gray-100;
+}
+span.hero-text::after{
+    content: "";
+    position: absolute;
+    inset: -4px;
+    background:
+        linear-gradient(#d2d5d2, #d2d5d2) top left,
+        linear-gradient(#d2d5d2, #d2d5d2) top right,
+        linear-gradient(#d2d5d2, #d2d5d2) bottom left,
+        linear-gradient(#d2d5d2, #d2d5d2) bottom right;
+    background-size: 7px 7px;
+    background-repeat: no-repeat;
+}
+button.search-icon-box{
+    left: 10px;
+    top: 10px;
+    padding: 1rem;
+    background-color: $green-100;
+}
+.search-input-hero-box{
+    width: 85%;
+}
+.arrow-icon-hero{
+    left: 0;
+    top: 65%;
+    transform: rotate(50deg);
+}
+.search-icon-box{
+    border: 1px solid transparent ;
+}
+.search-icon-box:hover{
+    border: 0.1px solid $green-300;
+}
+@media (max-width: 576px) {
+    .hero-img{
+    width: 80%;
+    padding: 20px;
+}
+.search-input-hero-box{
+    width: 100%;
+    padding: 0 30px;
+}
+button.search-icon-box{
+    left: 38px;
+    top: 6px;
+    padding: 0.75rem;
+}
+.description-text{
+    font-size: 15px;
+}
+}
+@media (min-width: 576px) and (max-width: 991.98px) {
+   button.search-icon-box{
+    top: 5px;
+     padding: 0.70rem;
+   }
+   .search-input-hero-box{
+    width: 100%;
+   }
+}
+/*---------------------- End hero section style ----------------------*/
+.text-hover-blue:hover{
+    color: $blue-500;
+    transition: all ease 0.3s;
+}
+@media (max-width: 576px){
+   .card-description{
+    font-size: 10px !important;
+   }
+   .card-author{
+    font-size: 10px !important;
+    
+   }
+}
+/*---------------------- End latest-courses section ----------------------*/
+.opacity-wave{
+    opacity: 0.1;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+ width: 100%;
+ height: 100%;
+}
+.swiper-slide .card-body > span {
+    display: block;
+    min-height: 52px;
+}
+.swiper-btn-next img:hover,
+.swiper-btn-prev img:hover{
+    background-color: $green-100;
+    color: $green;
+}
+#course-category .swiper-slide{
+    border: 2px solid transparent;
+}
+#course-category .swiper-slide:hover{
+    background-color:$green-100 !important;
+    border: 2px solid $green;
+}
+/*---------------------- End carousel course-category  ----------------------*/
+.text-truncate-1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+@media (max-width: 576px) {
+     .text-truncate-1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    }
+}
+.text-truncate-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.btn-read {
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+}
+@media (max-width: 576px) {
+.reading-time{
+    font-size: 10px !important;
+}
+// .card-author-blog{
+//     font-size: 10px !important;
+// }
+}
+.card img {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.card:hover img {
+    filter: brightness(1.3) !important;
+}
+/*---------------------- End blog  ----------------------*/
+
+.info-box {
+    background: #fff;
+    padding: 45px 60px 60px;
+    min-height: 540px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.02);
+    direction: rtl;
+}
+
+.info-box::before {
+    content: "";
+    position: absolute;
+    width: 175px;
+    height: 145px;
+    background: $green;
+    top: -15px;
+    left: -15px;
+    border-radius: 18px 0 0 18px;
+    z-index: -1;
+}
+
+.info-content {
+    max-height: 440px;
+    overflow: hidden;
+    transition: max-height 0.5s ease;
+}
+
+.info-content p {
+    line-height: 2.3;
+}
+
+.info-fade {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 130px;
+    background: linear-gradient(to bottom, transparent, #fff 90%);
+    pointer-events: none;
+    transition: opacity 0.3s;
+}
+
+.info-toggle {
+    position: absolute;
+    bottom: -24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 15px;
+    background: $white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    font-size: 27px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.info-box.expanded .info-content {
+    max-height: 3000px;
+}
+
+.info-box.expanded .info-fade {
+    opacity: 0;
+}
+
+@media (max-width: 768px) {
+    .info-box {
+        padding: 30px 20px 55px;
+        min-height: 450px;
+    }
+
+    .info-content {
+        max-height: 400px;
+    }
+
+    .info-content p {
+        line-height: 2.1;
+    }
+    #content-box{
+        h2{
+            font-size: 18px !important;
+        }
+    }
+}
+
+// ----------------- last section -----------------
+footer .container{
+    background-color: $gray-900;
+    height: 450x;
+}
+.social-icon{
+    background-color: #3a3a3a;
+    transition: all 0.3s ease;
+}
+.social-icon:hover{
+    background-color: $green !important;
+}
+footer .sabzlearn-2{
+    background-color: #3a3a3a !important;
+}

@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box !important;
+}
+input{
+    outline: none;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    list-style: none;
+    cursor: pointer;
+}
+a{
+    color: $dark;
+    text-decoration: none;
+}
+p{
+    margin: 0 !important;
+}
