@@ -261,7 +261,7 @@ button.search-icon-box{
     transition: all 0.3s ease;
     cursor: pointer;
 }
-.card:hover img {
+.card-header:hover img {
     filter: brightness(1.3) !important;
 }
 /*---------------------- End blog  ----------------------*/
@@ -355,6 +355,7 @@ button.search-icon-box{
 footer .container{
     background-color: $gray-900;
     height: 450x;
+    position: relative;
 }
 .social-icon{
     background-color: #3a3a3a;
@@ -365,4 +366,21 @@ footer .container{
 }
 footer .sabzlearn-2{
     background-color: #3a3a3a !important;
+}
+footer .container::before{
+    content: "";
+    background-color: $green;
+    width: 30%;
+    height: 40%;
+    position: absolute;
+    right: -20px;
+    top: -25px;
+    z-index: -1;
+    border-radius: 0.75rem;
+}
+@media (max-width: 576px) {
+  footer .container::before{
+    visibility: hidden;
+    opacity: 0;
+  }
 }
